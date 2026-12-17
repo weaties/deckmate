@@ -106,17 +106,17 @@ deckmate/
 │   └── roadmap.md
 │
 └── .claude/
-    └── skills/
-        ├── tdd-swift.md
-        ├── new-screen.md
-        ├── new-kit-module.md
-        ├── api-client.md
-        ├── architecture.md
-        ├── domain.md
-        ├── data-license.md
-        ├── pr-checklist.md
-        ├── spec.md
-        └── testflight.md
+    └── skills/                 # one folder per skill: <name>/SKILL.md
+        ├── tdd-swift/          #   (Claude Code only finds skills in this shape)
+        ├── new-screen/
+        ├── new-kit-module/
+        ├── api-client/
+        ├── architecture/
+        ├── domain/
+        ├── data-license/
+        ├── pr-checklist/
+        ├── spec/
+        └── testflight/
 ```
 
 > **Xcode project:** the `.xcodeproj` is created once via Xcode GUI. We

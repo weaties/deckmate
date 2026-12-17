@@ -1,6 +1,6 @@
 ---
 name: data-license
-description: Review client code against the HelmLog data licensing policy (co-op data is view-only, PII deletion rights, embargo)
+description: Review client code against the HelmLog data licensing policy (co-op data is view-only, PII deletion rights, embargo). Use before shipping any screen that shows peer, co-op, embargoed or PII data, and on any Export/Share/Delete affordance.
 ---
 
 # /data-license

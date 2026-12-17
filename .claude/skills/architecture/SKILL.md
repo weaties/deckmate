@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: Codebase comprehension — package map, data flow, complexity hotspots, risk-tier overlay
+description: Codebase comprehension — package map, data flow, complexity hotspots, risk-tier overlay. Use when asked how the codebase fits together, before a large refactor, or when onboarding to an unfamiliar area.
 ---
 
 # /architecture

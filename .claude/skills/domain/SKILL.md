@@ -1,12 +1,12 @@
 ---
 name: domain
-description: Sailing instrument domain reference — Signal K paths, NMEA 2000 PGNs, and racing concepts as they appear in the client
+description: Sailing instrument domain reference — Signal K paths, NMEA 2000 PGNs, and racing concepts as they appear in the client. Use when code touches instrument values (TWS, TWA, BSP, SOG, COG), Signal K paths, PGNs, polars or race marks.
 ---
 
 # /domain
 
 Sailing domain reference for anyone working on deckmate. For deep
-server-side detail see `../helmlog/.claude/skills/domain.md`; this file
+server-side detail see `../helmlog/.claude/skills/domain/SKILL.md`; this file
 focuses on the concepts that appear in the *client* — the numbers shown
 on the live screen and the annotations on the history view.
 

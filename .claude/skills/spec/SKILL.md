@@ -1,6 +1,6 @@
 ---
 name: spec
-description: Generate a structured spec (decision table, state diagram, or EARS) from a GitHub issue, then TDD from it
+description: Generate a structured spec (decision table, state diagram, or EARS) from a GitHub issue, then TDD from it. Use for permission gating, live/offline state transitions, embargo-aware rendering or other combinatorial or lifecycle-heavy features, before writing code.
 ---
 
 # /spec

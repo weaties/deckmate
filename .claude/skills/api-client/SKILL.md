@@ -1,6 +1,6 @@
 ---
 name: api-client
-description: Generate a Swift client method + Codable model from a HelmLog FastAPI route
+description: Generate a Swift client method + Codable model from a HelmLog FastAPI route. Use when adding or changing client code for a HelmLog server endpoint, or when Codable models drift from ../helmlog routes.
 ---
 
 # /api-client
