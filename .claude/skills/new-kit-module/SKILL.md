@@ -1,6 +1,6 @@
 ---
 name: new-kit-module
-description: Add a new module to the DeckMateKit Swift package (product + target + tests)
+description: Add a new module to the DeckMateKit Swift package (product + target + tests). Use when a concern is big enough for its own DeckMateKit module or Package.swift needs a new product/target.
 ---
 
 # /new-kit-module

@@ -1,6 +1,6 @@
 ---
 name: tdd-swift
-description: Test-driven development loop for Swift using XCTest / Swift Testing inside DeckMateKit
+description: Test-driven development loop for Swift using XCTest / Swift Testing inside DeckMateKit. Use when implementing or fixing any logic in DeckMateKit.
 ---
 
 # /tdd-swift

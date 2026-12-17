@@ -1,6 +1,6 @@
 ---
 name: testflight
-description: TestFlight distribution workflow — archive, upload, release notes, crew access
+description: TestFlight distribution workflow — archive, upload, release notes, crew access. Use when archiving, uploading or releasing a build to TestFlight, or adding testers.
 ---
 
 # /testflight

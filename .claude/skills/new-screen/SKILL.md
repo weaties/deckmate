@@ -1,6 +1,6 @@
 ---
 name: new-screen
-description: Scaffold a SwiftUI screen — View, ViewModel in DeckMateKit, preview, and unit test
+description: Scaffold a SwiftUI screen — View, ViewModel in DeckMateKit, preview, and unit test. Use when adding a new feature screen or view to any DeckMate target.
 ---
 
 # /new-screen

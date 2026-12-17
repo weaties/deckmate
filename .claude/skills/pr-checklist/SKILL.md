@@ -1,6 +1,6 @@
 ---
 name: pr-checklist
-description: Pre-PR verification — tests, lint, format, Xcode build, docs, risk-tier gates
+description: Pre-PR verification — tests, lint, format, Xcode build, docs, risk-tier gates. Use before opening or updating a pull request.
 ---
 
 # /pr-checklist
